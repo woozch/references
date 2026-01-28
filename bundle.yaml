@@ -1,0 +1,13 @@
+bundles:
+  2026_xai_project:
+    topics:
+      - biomedical/drug_discovery_review
+      - biomedical/genomics
+      - biomedical/target_discovery
+      - biomedical/protein_structure
+      - biomedical/therapeutics
+      - biomedical/molecule_representation_learning
+      - language_models/llm_review
+      - language_models/retrival_augmented_generation
+      - language_models/reasoning
+      - language_models/scientific_research
